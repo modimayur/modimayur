@@ -1,6 +1,6 @@
 ### **👋 Hi, I'm Modi Mayur!**  
 
-🚀 **Shopify Front-End Developer | Web Designer | JavaScript Enthusiast**  
+**Shopify Front-End Developer | Web Designer | JavaScript Enthusiast**  
 
 I'm a **Shopify Front-End Developer** and **Web Designer** based in **Rajkot, Gujarat, India**, with over **10 years of experience in front-end development**, including **5 years specializing in Shopify theme development**. My expertise lies in **creating pixel-perfect, high-performing, and conversion-optimized eCommerce stores**.  
 
